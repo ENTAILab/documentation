@@ -1,5 +1,17 @@
 [
   {
+    "author": "Tim Wolf",
+    "title": "Report for New Data Spaces",
+    "description": "We are pleased to announce the publishing of a new report as part of the New Data Spaces project titled: <a href=\"https://www.new-data-spaces.de/en-us/Start/Publications/New-Data-Spaces-Reports/Detail/detail/wp-3\" target=\"_blank\" rel=\"noreferrer\">Anonymisation Infrastructure for Social Science Research Data: Landscape, Challenges, and Directions</a>. We thank all projects who collaborated with us on this.",
+    "date": "2026-12-10"
+  },
+  {
+    "author": "Tim Wolf",
+    "title": "Shared Task Award at ArabicNLP 2026",
+    "description": "We are delighted to inform you that our system <strong>STAR-Ar</strong> won 3rd prize at ArabicNLP 2026 shared task on Arabic Argumentative Discourse Mining (Daleel). Our paper, <a href=\"https://aclanthology.org/2026.arabicnlp-sharedtasks.163/\" target=\"_blank\" rel=\"noreferrer\">“TTLab at Daleel 2026: STAR-Ar, Sequence Tagging for Argument Recognition in Arabic”</a>, details our approach to identifying argumentative structures in Arabic text.",
+    "date": "2026-12-10"
+  },
+  {
     "author": "Mevlüt Bagci",
     "title": "New <strong>ENTAILab Blog</strong> launched",
     "description": "The ENTAILab documentation now has a dedicated <a href=\"../blog/\">Blog page</a>, where new articles, evaluations, and technical updates will be published regularly.",
